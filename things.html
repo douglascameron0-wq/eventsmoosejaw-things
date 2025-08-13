@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Things to Do in Moose Jaw | Events Moose Jaw</title>
+  <meta name="description" content="Real, locally-curated things to do in Moose Jaw: history, tours, nature, culture, and live sports.">
+  <meta property="og:title" content="Things to Do in Moose Jaw">
+  <meta property="og:description" content="Top picks, history, tours, nature, culture & live sports — compact, fast, and real local links.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ff7f50">
+
+  <style>
+  :root{
+    --bg:#ffffff; --text:#0f172a; --muted:#475569;
+    --card:#f8fafc; --card-border:#e2e8f0;
+    --chip:#f1f5f9; --chip-text:#0f172a; --chip-active:#ff7f50;
+    --btn:#ff7f50; --btn-text:#0b1220; --btn-hover:#e56f45;
+    --badge:#22c55e; --badge-text:#052e16;
+    --accent:#ff7f50; --shadow: 0 6px 20px rgba(2,8,23,.08);
+    --max: 1100px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b1220; --text:#e2e8f0; --muted:#94a3b8;
+      --card:#0f172a; --card-border:#1f2937;
+      --chip:#111827; --chip-text:#e5e7eb; --chip-active:#ff9a72;
+      --btn:#ff9a72; --btn-text:#041014; --btn-hover:#ff865f;
+      --badge:#16a34a; --badge-text:#eafff1; --accent:#ff9a72;
+      --shadow: 0 6px 20px rgba(0,0,0,.35);
+    }
+  }
+
+  body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Arial}
+  .wrap{max-width:var(--max);margin:0 auto;padding:24px 20px}
+  header.nav{background:var(--card);border-bottom:1px solid var(--card-border)}
+  header.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{font-weight:800;letter-spacing:-.02em}
+  .back{display:inline-block;padding:8px 12px;border:1px solid var(--card-border);border-radius:10px;text-decoration:none;color:var(--text)}
+  .back:hover{background:var(--btn-hover);color:var(--btn-text);border-color:transparent}
+
+  h1{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:.6rem 0 .2rem}
+  .sub{color:var(--muted);font-size:.95rem;margin-bottom:10px}
+
+  /* Top Picks */
+  .top{position:sticky;top:0;background:var(--bg);z-index:3;padding:10px 0 12px}
+  .topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+  .tops{display:flex;gap:10px;overflow:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+  .topcard{min-width:230px;display:flex;gap:10px;align-items:center;padding:8px;background:var(--card);
+           border:1px solid var(--card-border);border-radius:12px;box-shadow:var(--shadow)}
+  .top-img{width:50px;height:50px;border-radius:10px;object-fit:cover;flex:0 0 50px;background:#ddd}
+  .top-info{min-width:0}
+  .top-name{font-weight:700;font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mini{display:inline-block;padding:6px 8px;font-size:.8rem;border-radius:8px;border:1px solid var(--card-border);text-decoration:none;color:var(--text)}
+  .mini.primary{background:var(--btn);color:var(--btn-text);border-color:transparent}
+  .mini:hover{background:var(--btn-hover);color:var(--btn-text);border-color:transparent}
+
+  /* Chips */
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
+  .chip{cursor:pointer;border:1px solid var(--card-border);background:var(--chip);color:var(--chip-text);
+        padding:8px 12px;border-radius:999px;font-size:.9rem;user-select:none}
+  .chip.is-active{background:var(--chip-active);color:#031318;border-color:transparent}
+
+  /* Grid */
+  .grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media (min-width:680px){.grid{grid-template-columns:1fr 1fr}}
+  @media (min-width:1024px){.grid{grid-template-columns:1fr 1fr 1fr}}
+
+  /* Cards */
+  .card{background:var(--card);border:1px solid var(--card-border);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .thumb{width:100%;height:140px;object-fit:cover;background:#ddd;display:block}
+  @media (min-width:680px){.thumb{height:120px}}
+  .card header{padding:12px 14px 0;display:flex;align-items:center;gap:10px}
+  .ico{width:20px;height:20px;opacity:.9;flex:0 0 20px}
+  .name{font-weight:700;font-size:1rem;line-height:1.3;flex:1}
+  .badges{display:flex;gap:8px}
+  .badge{font-size:.72rem;background:var(--badge);color:var(--badge-text);padding:4px 8px;border-radius:999px;font-weight:700}
+  .body{padding:10px 14px 14px;display:flex;flex-direction:column;gap:10px}
+  .desc{font-size:.95rem}
+  .meta{color:var(--muted);font-size:.85rem;display:flex;gap:10px;flex-wrap:wrap}
+  .actions{margin-top:4px;display:flex;gap:10px;flex-wrap:wrap}
+  .btn{appearance:none;text-decoration:none;border:none;cursor:pointer;background:var(--btn);color:var(--btn-text);
+       padding:8px 12px;border-radius:10px;font-weight:700;font-size:.9rem}
+  .btn:hover{background:var(--btn-hover)}
+  .btn.secondary{background:transparent;color:var(--text);border:1px solid var(--card-border)}
+  details summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-weight:700}
+  details summary::-webkit-details-marker{display:none}
+  .foot{margin-top:18px;color:var(--muted);font-size:.82rem}
+  .empty{display:none;text-align:center;padding:24px;color:var(--muted);border:1px dashed var(--card-border);border-radius:12px}
+  .empty.show{display:block}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <div class="brand">Events Moose Jaw</div>
+      <a class="back" href="/">← Back to Home</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Things to Do in Moose Jaw</h1>
+    <div class="sub">Top picks, history, tours, nature, culture, and live sports — compact, fast, and real local links.</div>
+
+    <section class="top" aria-label="Top picks">
+      <div class="topbar"><b>Top Picks</b><span class="sub">Tap to jump</span></div>
+      <div class="tops" id="top"></div>
+    </section>
+
+    <div class="chips" id="chips"></div>
+    <section class="grid" id="grid" aria-live="polite"></section>
+    <div class="empty" id="empty">No items match that filter (try clearing a category).</div>
+
+    <div class="foot">Note: Al Capone stories are part of local lore—fun, but unproven. Always check hours/seasonality before you go.</div>
+    <noscript><p class="foot">This page needs JavaScript enabled to display content.</p></noscript>
+  </main>
+
+<script>
+// ---- DATA ----
+const ITEMS = [
+  { id:"tunnels", name:"Tunnels of Moose Jaw", category:"History & Heritage",
+    short:"Immersive underground tours: Chicago Connection, Passage to Fortune, and Bunker 24.",
+    where:"18 Main St N (Downtown)",
+    map:"https://maps.google.com/?q=18+Main+St+N+Moose+Jaw",
+    bestFor:"First-time visitors, families, rainy days",
+    link:"https://tunnelsofmoosejaw.com/",
+    badges:["Popular"], icon:"history",
+    expect:"Guided theatrical tours; book ahead on weekends and holidays.", img:null },
+  { id:"wdm", name:"Western Development Museum (Moose Jaw)", category:"History & Heritage",
+    short:"Saskatchewan innovation—aviation, transportation, prairie life exhibits.",
+    where:"50 Diefenbaker Dr", map:"https://maps.google.com/?q=50+Diefenbaker+Dr+Moose+Jaw",
+    bestFor:"History buffs, kids, Snowbirds fans",
+    link:"https://wdm.ca/moose-jaw/", badges:[], icon:"museum",
+    expect:"Rotating galleries + permanent collections; check special programs.", img:null },
+  { id:"sukanen", name:"Sukanen Ship Pioneer Village & Museum", category:"History & Heritage",
+    short:"Recreated 1900s prairie village & Tom Sukanen’s handcrafted ship.",
+    where:"Hwy 2 S (~13 km from city)",
+    map:"https://maps.google.com/?q=Sukanen+Ship+Pioneer+Village+%26+Museum",
+    bestFor:"Day trips, photographers", link:"https://www.sukanenshipmuseum.ca/",
+    badges:["Seasonal"], icon:"village",
+    expect:"Open seasonally; confirm hours and events before driving out.", img:null },
+
+  { id:"mac", name:"Mac the Moose & Visitor Centre", category:"Icons & Tours",
+    short:"Photo with Mac (world-tall moose) + visitor info and local merch.",
+    where:"450 Diefenbaker Dr", map:"https://maps.google.com/?q=450+Diefenbaker+Dr+Moose+Jaw",
+    bestFor:"Quick stops, families", link:"https://moosejaw.ca/visitors",
+    badges:["Free"], icon:"moose",
+    expect:"Easy parking; combine with WDM or Trolley Tours nearby.", img:null },
+  { id:"trolley", name:"Historic Trolley Tours", category:"Icons & Tours",
+    short:"Guided trolley rides through downtown stories, landmarks, and legends.",
+    where:"Departs: Tourism Moose Jaw (Visitor Centre)",
+    map:"https://maps.google.com/?q=Tourism+Moose+Jaw+450+Diefenbaker+Dr",
+    bestFor:"Groups, seniors, easy sightseeing",
+    link:"https://www.tourismmoosejaw.com/trolleys-tours",
+    badges:["Seasonal"], icon:"trolley",
+    expect:"Daytime, Ghost, and True Crime options; limited accessibility—check details.", img:null },
+
+  { id:"temple", name:"Temple Gardens Hotel & Spa (Mineral Pool)", category:"Nature & Relax",
+    short:"Geothermal mineral pool with indoor-to-rooftop swim-through.",
+    where:"24 Fairford St E (Downtown)", map:"https://maps.google.com/?q=24+Fairford+St+E+Moose+Jaw",
+    bestFor:"Couples, unwind days", link:"https://www.templegardenshotel.com/the-pool",
+    badges:["Relax"], icon:"spa",
+    expect:"Capacity limits can apply; review public swim details before visiting.", img:null },
+  { id:"wakamow", name:"Wakamow Valley", category:"Nature & Relax",
+    short:"Urban nature: 500+ acres and 20+ km of trails, playgrounds, canoeing, picnic spots.",
+    where:"Moose Jaw River corridor", map:"https://maps.google.com/?q=Wakamow+Valley+Moose+Jaw",
+    bestFor:"Families, outdoor lovers", link:"https://www.wakamow.ca/",
+    badges:["Free"], icon:"leaf",
+    expect:"Trail surfaces vary; check conditions and seasonal amenities.", img:null },
+  { id:"buffalo-pound", name:"Buffalo Pound Provincial Park", category:"Nature & Relax",
+    short:"Close getaway for camping, swimming, fishing, disc-golf, and Nicolle Flats hikes.",
+    where:"~20–30 min NE of Moose Jaw", map:"https://maps.google.com/?q=Buffalo+Pound+Provincial+Park",
+    bestFor:"Weekend trips, hikers", link:"https://saskparks.tourismsaskatchewan.com/buffalo-pound",
+    badges:["Short drive"], icon:"park",
+    expect:"Reserve campsites in advance during peak season.", img:null },
+
+  { id:"mjmag", name:"Moose Jaw Museum & Art Gallery", category:"Arts & Culture",
+    short:"Exhibits & programs in Crescent Park—local and touring shows.",
+    where:"461 Langdon Cres (Crescent Park)", map:"https://maps.google.com/?q=461+Langdon+Cres+Moose+Jaw",
+    bestFor:"Art lovers, quiet afternoons", link:"https://www.mjmag.ca/",
+    badges:[], icon:"gallery",
+    expect:"Closed some Mondays; check current exhibitions before you go.", img:null },
+  { id:"murals", name:"Historic Downtown & Murals", category:"Arts & Culture",
+    short:"Self-guided walk: heritage facades, public art, indie shops & cafés.",
+    where:"Main St N & Fairford area", map:"https://maps.google.com/?q=Main+St+N+%26+Fairford+St+Moose+Jaw",
+    bestFor:"Strollers, photographers", link:"https://www.tourismsaskatchewan.com/community/401/moose-jaw",
+    badges:["Free"], icon:"mural",
+    expect:"Best in daylight; lots of café stops and boutiques en route.", img:null },
+
+  { id:"warriors", name:"Moose Jaw Warriors (WHL)", category:"Live Sports",
+    short:"Elite junior hockey at the Moose Jaw Events Centre—electric game nights.",
+    where:"110 1st Ave NW", map:"https://maps.google.com/?q=Moose+Jaw+Events+Centre",
+    bestFor:"Sports fans, families", link:"https://mjwarriors.ca/",
+    badges:["Game night"], icon:"hockey",
+    expect:"Weekend games sell fast; buy tickets early.", img:null }
+];
+
+const TOP = ["tunnels","wakamow","warriors"];
+
+// ---- Icons ----
+const ICONS = {
+  history:'<svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 3a9 9 0 1 0 8.485 6.027 1 1 0 1 0-1.9.626A7 7 0 1 1 13 5V3zm1 2a1 1 0 0 0-2 0v6a1 1 0 0 0 .553.894l4 2a1 1 0 1 0 .894-1.788L14 10.618V5z"/></svg>',
+  museum:'<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 3 7v2h18V7l-9-4zm-7 8v7H3v2h18v-2h-2v-7h-2v7H7v-7H5z"/></svg>',
+  village:'<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M4 10l4-4 4 4v7H4v-7zm8 2l4-4 4 4v5h-8v-5z"/></svg>',
+  moose:'<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M3 8c2 0 3-1 4-3 1 2 2 3 4 3h2c2 0 3-1 4-3 1 2 2 3 4 3v2c-2 0-3-1-4-3-.8 1.6-2 3-4 3h-2c-2 0-3-1.4-4-3-.8 2-2 3-4 3V8zm3 5a4 4 0 1 0 8 0H6z"/></svg>',
+  trolley:'<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h16a2 2 0 0 1 2 2v6H2V8a2 2 0 0 1 2-2zm0 10h16v2H4v-2zm3 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>',
+  spa:'<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c3 3 3 6 0 9-3-3-3-6 0-9zm-6 9c3 3 3 6 0 9-3-3-3-6 0-9zm12 0c3 3 3 6 0 9-3-3-3-6 0-9z"/></svg>',
+  leaf:'<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M20 3S8 4 5 13c-3 9 7 9 10 4 3-5 5-9 5-14zm-7 8c-1 3-3 6-6 7"/></svg>',
+  park:'<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l4 7h-3l3 5h-3l2 4H9l2-4H8l3-5H8l4-7z"/></svg>',
+  gallery:'<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16v14H4V5zm3 3v8h10V8H7zm2 2h2v2H9v-2z"/></svg>',
+  mural:'<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M3 4h18v4H3V4zm0 6h10v10H3V10zm12 0h6v10h-6V10z"/></svg>',
+  hockey:'<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M4 18l8-12 2 1-8 12H4zm10 0 4-6 2 1-4 6h-2zM2 20h20v2H2z"/></svg>'
+};
+
+// ---- Mount helpers ----
+const $grid = document.getElementById('grid');
+const $chips = document.getElementById('chips');
+const $empty = document.getElementById('empty');
+const $top = document.getElementById('top');
+
+const categories = Array.from(new Set(ITEMS.map(i => i.category)));
+let active = 'All';
+
+function topPicks(){
+  $top.innerHTML = '';
+  TOP.map(id => ITEMS.find(x => x.id===id)).filter(Boolean).forEach(item => {
+    const card = document.createElement('div');
+    card.className = 'topcard';
+    const img = document.createElement('img');
+    img.className = 'top-img'; img.alt='';
+    if(item.img){ img.src=item.img; img.loading='lazy'; } else { img.style.background='#cbd5e1'; }
+    const info = document.createElement('div'); info.className = 'top-info';
+    const name = document.createElement('div'); name.className='top-name'; name.textContent=item.name;
+    const ctas = document.createElement('div');
+    const jump = document.createElement('a'); jump.href = '#ttd-' + item.id; jump.className='mini'; jump.textContent='Details';
+    const off = document.createElement('a'); off.href=item.link; off.target='_blank'; off.rel='noopener'; off.className='mini primary'; off.textContent='Official';
+    ctas.className='top-cta'; ctas.appendChild(jump); ctas.appendChild(off);
+    info.appendChild(name); info.appendChild(ctas);
+    card.appendChild(img); card.appendChild(info);
+    $top.appendChild(card);
+  });
+}
+
+function chips(){
+  $chips.innerHTML = '';
+  const all = chip('All', true); $chips.appendChild(all);
+  categories.forEach(c => $chips.appendChild(chip(c, false)));
+}
+function chip(label, isActive){
+  const b = document.createElement('button');
+  b.className = 'chip' + (isActive ? ' is-active' : '');
+  b.textContent = label;
+  b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+  b.onclick = () => {
+    active = label;
+    document.querySelectorAll('.chip').forEach(el => el.classList.remove('is-active'));
+    b.classList.add('is-active');
+    render();
+  };
+  return b;
+}
+
+function render(){
+  const list = active === 'All' ? ITEMS : ITEMS.filter(i => i.category === active);
+  $grid.innerHTML = '';
+  list.forEach(addCard);
+  $empty.classList.toggle('show', list.length === 0);
+}
+
+function addCard(item){
+  const wrap = document.createElement('article'); wrap.className='card'; wrap.id='ttd-' + item.id;
+
+  if(item.img){
+    const img = document.createElement('img'); img.className='thumb'; img.alt=''; img.loading='lazy'; img.decoding='async'; img.src=item.img;
+    wrap.appendChild(img);
+  }
+
+  const header = document.createElement('header');
+  const svg = document.createElement('div'); svg.innerHTML = ICONS[item.icon] || ICONS.leaf; header.appendChild(svg.firstChild);
+  const name = document.createElement('div'); name.className='name'; name.textContent=item.name; header.appendChild(name);
+  const bs = document.createElement('div'); bs.className='badges';
+  (item.badges||[]).forEach(b => { const s=document.createElement('span'); s.className='badge'; s.textContent=b; bs.appendChild(s); });
+  header.appendChild(bs);
+  wrap.appendChild(header);
+
+  const body = document.createElement('div'); body.className='body';
+  const desc = document.createElement('div'); desc.className='desc'; desc.textContent=item.short;
+  const meta = document.createElement('div'); meta.className='meta';
+  meta.innerHTML = '<span><strong>Where:</strong> ' + item.where + '</span> • <span><strong>Best for:</strong> ' + item.bestFor + '</span>';
+  const actions = document.createElement('div'); actions.className='actions';
+  if(item.link){ const a=document.createElement('a'); a.className='btn'; a.href=item.link; a.target='_blank'; a.rel='noopener'; a.textContent='Official site'; actions.appendChild(a); }
+  if(item.map){ const m=document.createElement('a'); m.className='btn secondary'; m.href=item.map; m.target='_blank'; m.rel='noopener'; m.textContent='Map'; actions.appendChild(m); }
+  const det = document.createElement('details');
+  const sum = document.createElement('summary'); sum.textContent='What to expect'; det.appendChild(sum);
+  const d = document.createElement('div'); d.className='desc'; d.style.marginTop='8px'; d.textContent = item.expect || 'Check seasonal hours & booking, especially on weekends and holidays.';
+  det.appendChild(d);
+
+  body.appendChild(desc); body.appendChild(meta); body.appendChild(actions); body.appendChild(det);
+  wrap.appendChild(body);
+
+  $grid.appendChild(wrap);
+}
+
+// init
+topPicks(); chips(); render();
+</script>
+</body>
+</html>
